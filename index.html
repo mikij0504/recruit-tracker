@@ -1,10 +1,10 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>招募面試追蹤</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232f7de1'/%3E%3Cstop offset='1' stop-color='%2322a3a3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url%28%23g%29'/%3E%3Crect x='17' y='14' width='30' height='38' rx='4' fill='%23fff'/%3E%3Crect x='25' y='9' width='14' height='9' rx='3' fill='%23fff' stroke='%232a8f9c' stroke-width='2'/%3E%3Cpath d='M23 31l5 5 9-10' fill='none' stroke='%232a8f9c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='23' y='43' width='18' height='3' rx='1.5' fill='%23cbd5e1'/%3E%3C/svg%3E"><meta name="theme-color" content="#2f7de1"><style>
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>翊禎的HR小幫手｜HR Buddy</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232f7de1'/%3E%3Cstop offset='1' stop-color='%2322a3a3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url%28%23g%29'/%3E%3Ccircle cx='29' cy='25' r='9' fill='%23fff'/%3E%3Cpath d='M12 52c0-10 7.6-16 17-16s17 6 17 16z' fill='%23fff'/%3E%3Cpath d='M48 10l2.6 5.4L56 18l-5.4 2.6L48 26l-2.6-5.4L40 18l5.4-2.6z' fill='%23ffd45a'/%3E%3C/svg%3E"><meta name="theme-color" content="#2f7de1"><style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eaf0f8;--card:#fff;--tx:#1b2638;--mu:#66738a;--bd:#d6dfec;--ac:#2f6fd0;--acx:#fff;--h1:#2f7de1;--h2:#22a3a3;--tint:#f2f6fc}
 :root[data-theme=dark]{--bg:#11161f;--card:#1a2230;--tx:#e8edf5;--mu:#93a0b6;--bd:#2b3648;--ac:#6ea2e6;--acx:#0e1520;--h1:#25508a;--h2:#1b6a72;--tint:#202a3b}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#11161f;--card:#1a2230;--tx:#e8edf5;--mu:#93a0b6;--bd:#2b3648;--ac:#6ea2e6;--acx:#0e1520;--h1:#25508a;--h2:#1b6a72;--tint:#202a3b}}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 system-ui,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:10px 12px;box-shadow:0 2px 8px rgba(20,60,110,.25)}
-.brand{font-weight:700;font-size:17px;padding:0 0 8px}.tabs{display:flex;gap:4px;overflow-x:auto;align-items:center;background:rgba(255,255,255,.2);border-radius:12px;padding:4px}
+.brand{font-weight:700;font-size:17px;padding:0 0 8px}.brand .en{font-weight:400;font-size:13px;opacity:.85;margin-left:8px;letter-spacing:.5px}.tabs{display:flex;gap:4px;overflow-x:auto;align-items:center;background:rgba(255,255,255,.2);border-radius:12px;padding:4px}
 .tabs button{background:transparent;border:0;border-radius:9px;color:#fff;padding:7px 14px;white-space:nowrap}.tabs button.on{background:#fff;color:#1f5fb8;font-weight:700;box-shadow:0 1px 3px rgba(0,0,0,.18)}.tabs .mu{color:#ffe08a;white-space:nowrap;padding:0 8px}
 button,select,input,textarea{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:6px 10px}
 input:focus,select:focus,textarea:focus{border-color:var(--ac);outline:none}:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
@@ -15,7 +15,7 @@ main{padding:14px 12px 28px;max-width:1200px;margin:auto}
 .board{display:flex;gap:8px;overflow-x:auto;align-items:flex-start;padding-bottom:4px}
 .col{min-width:200px;flex:1;background:var(--card);background:color-mix(in srgb,var(--c) 9%,var(--card));border-top:3px solid var(--c);border-radius:10px;padding:8px}
 .col h4{display:flex;justify-content:space-between;align-items:center;color:var(--c);margin:2px 0 8px;font-size:13px}.col h4 i{font-style:normal;background:var(--c);color:#fff;border-radius:10px;padding:0 8px;font-size:12px}
-.kc{border-left:4px solid var(--c);cursor:pointer}.jc{border-left:5px solid var(--c)}
+.kc{border-left:4px solid var(--c);cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.col{min-height:140px;transition:background .15s}.col.over{outline:2px dashed var(--c);outline-offset:-2px;background:color-mix(in srgb,var(--c) 20%,var(--card))}.kc.dragging{opacity:.35}.ghost{position:fixed;z-index:50;pointer-events:none;margin:0;transform:rotate(3deg);box-shadow:0 10px 24px rgba(20,35,60,.3)}body.dg,body.dg *{cursor:grabbing!important}.jc{border-left:5px solid var(--c)}
 .pill{display:inline-block;font-size:12px;border-radius:10px;padding:0 8px;background:var(--c);color:#fff;vertical-align:middle}
 .tag{display:inline-block;font-size:12px;background:var(--tint);border:1px solid var(--bd);border-radius:10px;padding:0 7px;color:var(--mu)}
 .mu{color:var(--mu);font-size:13px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.row>label{display:flex;flex-direction:column;font-size:13px;color:var(--mu);gap:2px;flex:1;min-width:130px}
@@ -80,7 +80,7 @@ async function autoBackup(){if(!Object.keys(S.jobs).length&&!Object.keys(S.cands
  var all=await root.collection('backups').get(),ids=all.docs.map(function(x){return x.id}).filter(function(x){return/^bk-/.test(x)}).sort();for(var i=0;i<ids.length-30;i++)await delChunks('backups',ids[i]);S.bks=null}catch(e){console.warn('backup',e)}}
 function rr(){var f=document.activeElement;if(f&&/^(INPUT|TEXTAREA)$/.test(f.tagName))return;render()}
 // --- 登入 ---
-function vLogin(){if($('#le'))return;$('#nav').innerHTML='<div class="brand">招募面試追蹤</div>';$('#app').innerHTML='<div class="card" style="max-width:380px;margin:40px auto"><b>登入</b><div class="row" style="margin-top:8px"><label><span>Email</span><input id="le" type="email" autocomplete="username"></label></div><div class="row"><label><span>密碼</span><input id="lp" type="password" autocomplete="current-password"></label></div><button class="p" data-a="login">登入</button> <span id="lmsg" class="mu"></span></div>'}
+function vLogin(){if($('#le'))return;$('#nav').innerHTML='<div class="brand">翊禎的HR小幫手<small class="en">HR Buddy</small></div>';$('#app').innerHTML='<div class="card" style="max-width:380px;margin:40px auto"><b>登入 HR Buddy</b><div class="row" style="margin-top:8px"><label><span>Email</span><input id="le" type="email" autocomplete="username"></label></div><div class="row"><label><span>密碼</span><input id="lp" type="password" autocomplete="current-password"></label></div><button class="p" data-a="login">登入</button> <span id="lmsg" class="mu"></span></div>'}
 function doLogin(){var e=($('#le').value||'').trim(),p=$('#lp').value||'',m=$('#lmsg');if(!e||!p){m.textContent='請輸入 Email 和密碼';return}m.textContent='登入中…';
  firebase.auth().signInWithEmailAndPassword(e,p).catch(function(x){m.textContent={'auth/invalid-credential':'Email 或密碼錯誤','auth/wrong-password':'Email 或密碼錯誤','auth/user-not-found':'Email 或密碼錯誤','auth/invalid-email':'Email 格式不正確','auth/too-many-requests':'嘗試太多次，請稍後再試','auth/network-request-failed':'無法連線，請確認網路'}[x.code]||('登入失敗：'+x.code)})}
 document.addEventListener('keydown',function(e){if(e.key=='Enter'&&e.target&&(e.target.id=='lp'||e.target.id=='le'))doLogin()});
@@ -95,27 +95,27 @@ function src(c){return c.src==='仲介'?'仲介 '+(c.agency||''):c.src||''}
 function rsDesc(j){if(j.reason=='離職補人')return'離職補人：'+(j.who||'')+(j.d1?'（'+j.d1+' 離職）':'');if(j.reason=='留停補人')return'留停補人：'+(j.who||'')+(j.d1||j.d2?'（'+(j.d1||'')+'～'+(j.d2||'')+'）':'');return(j.reason||'')+(j.note?'：'+j.note:'')}
 function pgOf(p){for(var i=0;i<NAV.length;i++)if(NAV[i][2].indexOf(p)>=0)return NAV[i][0];return''}
 function nav(){var g=pgOf(S.tab);
- var h='<div class="brand">招募面試追蹤</div><div class="tabs">'+NAV.map(function(n){var p=n[0]=='hire'?(S.last.hire||'board'):n[2][0];return'<button data-a="tab" data-v="'+p+'" class="'+(g==n[0]?'on':'')+'">'+n[1]+'</button>'}).join('')+'<span class="mu">'+E(SS)+'</span><button data-a="logout">登出</button></div>';
+ var h='<div class="brand">翊禎的HR小幫手<small class="en">HR Buddy</small></div><div class="tabs">'+NAV.map(function(n){var p=n[0]=='hire'?(S.last.hire||'board'):n[2][0];return'<button data-a="tab" data-v="'+p+'" class="'+(g==n[0]?'on':'')+'">'+n[1]+'</button>'}).join('')+'<span class="mu">'+E(SS)+'</span><button data-a="logout">登出</button></div>';
  if(g=='hire'){var cur=S.tab=='cand'?S.back:S.tab=='job'?'jobs':S.tab;h+='<div class="sub">'+SUBS.map(function(t){return'<button data-a="tab" data-v="'+t[0]+'" class="'+(cur==t[0]?'on':'')+'">'+t[1]+'</button>'}).join('')+'</div>'}
  return h}
 var lastView='';
-function render(){if(!U)return vLogin();if(!RDY){$('#nav').innerHTML='<div class="brand">招募面試追蹤</div>';$('#app').innerHTML='<div class="card mu">'+(S.toast?E(S.toast)+'<br>':'')+'資料載入中…</div>';return}if(SUBS.some(function(t){return t[0]==S.tab}))S.last.hire=S.tab;$('#nav').innerHTML=nav();var h=S.toast?'<div class="toast">'+E(S.toast)+'</div>':'';
+function render(){if(DG&&DG.on)return;if(!U)return vLogin();if(!RDY){$('#nav').innerHTML='<div class="brand">翊禎的HR小幫手<small class="en">HR Buddy</small></div>';$('#app').innerHTML='<div class="card mu">'+(S.toast?E(S.toast)+'<br>':'')+'資料載入中…</div>';return}if(SUBS.some(function(t){return t[0]==S.tab}))S.last.hire=S.tab;$('#nav').innerHTML=nav();var h=S.toast?'<div class="toast">'+E(S.toast)+'</div>':'';
  var v={home:vHome,board:vBoard,jobs:vJobs,org:vOrg,gap:vGap,rec:vRec,cand:vCand,job:vJob,bank:vBank,canned:vCanned,books:vBooks,routine:vRoutine,cal:vCal,att:vAtt,proj:vProj,data:vData}[S.tab]||vData;$('#app').innerHTML=h+v();
  var vk=S.tab+(S.tab=='cand'?S.sel:'');if(vk!=lastView){lastView=vk;window.scrollTo(0,0)}
  if(S.tab=='cand'){var cc=S.cands[S.sel];if(cc&&cc.fileId&&!FU[cc.fileId])loadFile(cc.fileId)}}
 function jobOpts(sel,all){return'<option value="">'+(all||'— 選擇職缺 —')+'</option>'+Object.keys(S.jobs).map(function(i){return'<option value="'+i+'"'+(i==sel?' selected':'')+'>'+E(jobName(i))+'</option>'}).join('')}
-function card(i){var c=S.cands[i],s=stg(c);return'<div class="card kc" style="--c:'+STC[s]+'" data-a="open" data-v="'+i+'"><b>'+E(c.name||'未命名')+'</b><br><span class="mu">'+E(jobName(c.job))+'</span><br><span class="tag">'+E(src(c))+'</span> '+(c.date?' <span class="tag">'+md(c.date)+'</span>':'')+'</div>'}
+function card(i){var c=S.cands[i],s=stg(c);return'<div class="card kc" style="--c:'+STC[s]+'" data-a="open" data-v="'+i+'" data-drag="stage" data-id="'+i+'"><b>'+E(c.name||'未命名')+'</b><br><span class="mu">'+E(jobName(c.job))+'</span><br><span class="tag">'+E(src(c))+'</span> '+(c.date?' <span class="tag">'+md(c.date)+'</span>':'')+'</div>'}
 function vBoard(){
  var td=today(),lim=addD(td,7),ids=Object.keys(S.cands).filter(function(i){return!S.flt||S.cands[i].job==S.flt});
  var up=ids.filter(function(i){var d=(S.cands[i].date||'').slice(0,10);return d&&d>=td&&d<=lim}).sort(function(a,b){return S.cands[a].date>S.cands[b].date?1:-1});
  var h='<div class="row"><button class="p" data-a="newc">＋ 新增人選</button><select data-a="flt">'+jobOpts(S.flt,'全部職缺')+'</select></div>';
  h+=vGap()+pnO('7 天內面試','#d08a12',up.length+' 場')+(up.length?up.map(function(i){var c=S.cands[i];return'<div><a href="#" data-a="open" data-v="'+i+'">'+md(c.date)+' '+E(c.name)+'</a> <span class="tag">'+stg(c)+'</span> <span class="mu">'+E(jobName(c.job))+'</span></div>'}).join(''):'<div class="mu">7 天內沒有面試</div>')+PC;
- h+=pnO('面試進度','#2f6fd0','合格／不合格／不約面試超過面試日 20 天後隱藏')+'<div class="board">';
- ST.forEach(function(s){var l=ids.filter(function(i){var c=S.cands[i];if(stg(c)!=s)return false;if(HID.indexOf(s)>=0){var b=(c.date||'').slice(0,10)||c.created||td;return diff(td,b)<=20}return true});
-  h+='<div class="col" style="--c:'+STC[s]+'"><h4>'+s+'<i>'+l.length+'</i></h4>'+l.map(card).join('')+'</div>'});
- h+='</div>'+PC+pnO('採用進度','#2e9a64','面試合格者')+'<div class="board">';
+ h+=pnO('面試進度','#2f6fd0','拖曳卡片可變更階段（手機請長按）｜合格／不合格／不約面試超過 20 天後隱藏')+'<div class="board">';
+ ST.forEach(function(s){var l=ids.filter(function(i){var c=S.cands[i];if(stg(c)!=s)return false;if(HID.indexOf(s)>=0){var b=(c.date||'').slice(0,10)||c.created||td;if(c.stAt&&c.stAt>b)b=c.stAt;return diff(td,b)<=20}return true});
+  h+='<div class="col" style="--c:'+STC[s]+'" data-drop="stage" data-v="'+s+'"><h4>'+s+'<i>'+l.length+'</i></h4>'+l.map(card).join('')+'</div>'});
+ h+='</div>'+PC+pnO('採用進度','#2e9a64','面試合格者｜拖曳卡片可變更採用進度')+'<div class="board">';
  AD.forEach(function(s){var l=ids.filter(function(i){var c=S.cands[i];return stg(c)=='面試合格'&&c.adopt==s});
-  h+='<div class="col" style="--c:'+ADC[s]+'"><h4>'+s+'<i>'+l.length+'</i></h4>'+l.map(function(i){var c=S.cands[i];return'<div class="card kc" style="--c:'+ADC[s]+'" data-a="open" data-v="'+i+'"><b>'+E(c.name||'未命名')+'</b><br><span class="mu">'+E(jobName(c.job))+'</span>'+(c.onboard?'<br><span class="tag">報到 '+E(c.onboard)+'</span>':'')+'</div>'}).join('')+'</div>'});
+  h+='<div class="col" style="--c:'+ADC[s]+'" data-drop="adopt" data-v="'+s+'"><h4>'+s+'<i>'+l.length+'</i></h4>'+l.map(function(i){var c=S.cands[i];return'<div class="card kc" style="--c:'+ADC[s]+'" data-a="open" data-v="'+i+'" data-drag="adopt" data-id="'+i+'"><b>'+E(c.name||'未命名')+'</b><br><span class="mu">'+E(jobName(c.job))+'</span>'+(c.onboard?'<br><span class="tag">報到 '+E(c.onboard)+'</span>':'')+'</div>'}).join('')+'</div>'});
  return h+'</div>'+PC}
 function jf(j,f,l,req,t){return'<label><span>'+l+(req?'<b class="r">*</b>':'')+'</span><input '+(t?'type="'+t+'" ':'')+'data-f="'+f+'" value="'+E(j[f])+'"></label>'}
 function jobCard(i,j0,d){var m=S.msg[i],mh=m?' <b style="color:'+(m.ok?'var(--ac)':'#c0392b')+'">'+E(m.t)+'</b>':'',n=Object.keys(S.cands).filter(function(k){return S.cands[k].job==i}).length;
@@ -333,7 +333,7 @@ document.addEventListener('click',function(e){var t=e.target.closest('[data-a]')
 document.addEventListener('change',function(e){var t=e.target;if(t.matches&&t.matches('[data-job] select[data-f=reason],[data-job] select[data-f=st]')){var card=t.closest('[data-job]'),i=card.dataset.job;S.work[i]=collect(card,S.work[i]||S.jobs[i]||S.draft[i]);render()}});
 async function H(e){var t=e.target,a=t.dataset.a;if(!a)return;var c=S.cands[S.sel];
  if(a=='flt'){S.flt=t.value;render()}else if(a=='rf'){S.rf[t.dataset.f]=t.value;render()}
- else if(a=='cf'){var f=t.dataset.f;c[f]=t.value;if(f=='result'){var m={'合格':'面試合格','不合格':'面試不合格','備取':'面試完成'}[t.value];if(m)c.stage=m}
+ else if(a=='cf'){var f=t.dataset.f;c[f]=t.value;if(f=='stage'||f=='result')c.stAt=today();if(f=='result'){var m={'合格':'面試合格','不合格':'面試不合格','備取':'面試完成'}[t.value];if(m)c.stage=m}
   if((f=='stage'||f=='result')&&stg(c)=='面試合格'&&!c.adopt)c.adopt=AD[0];mark('cands',S.sel,c);if(/^(job|src|stage|result)$/.test(f)){flush();render()}}
  else if(a=='qf'){c.qs[+t.dataset.n][t.dataset.f]=t.value;mark('cands',S.sel,c)}
  else if(a=='canchk'){var q=S.cats[+t.dataset.c].q[+t.dataset.k];c.qs=c.qs||[];if(t.checked)c.qs.push({t:'罐頭',q:q,a:''});else{var x=c.qs.findIndex(function(z){return z.t=='罐頭'&&z.q==q});if(x>=0)c.qs.splice(x,1)}save('cands',S.sel,c);render()}
@@ -365,4 +365,28 @@ function start(){var wait=3,first={jobs:1,cands:1,meta:1};function done(){if(--w
  if(typeof firebase=='undefined'){$('#app').innerHTML='<div class="card"><b>無法載入 Firebase 元件</b><br>請確認網路可以連到 www.gstatic.com。</div>';return}
  firebase.initializeApp(FC);
  firebase.auth().onAuthStateChanged(function(u){unsub.forEach(function(f){f()});unsub=[];RDY=false;resetData();U=u;if(!u){root=null;SS='';render();return}root=firebase.firestore().collection('users').doc(u.uid);SS='連線中…';render();start()})})();
+// ===== 看板拖曳（滑鼠直接拖；手機長按 0.35 秒後拖） =====
+var DG=null,NOCLICK=0,PENDR=0;
+document.addEventListener('pointerdown',function(e){var k=e.target.closest&&e.target.closest('[data-drag]');if(!k||e.button>0)return;
+ DG={el:k,id:k.dataset.id,kind:k.dataset.drag,x:e.clientX,y:e.clientY,on:false,touch:e.pointerType!='mouse'};
+ if(DG.touch){var g=DG;g.tm=setTimeout(function(){if(DG===g&&!g.on){dgStart(g.x,g.y);if(navigator.vibrate)navigator.vibrate(30)}},350)}});
+document.addEventListener('pointermove',function(e){var g=DG;if(!g)return;
+ if(!g.on){var d=Math.abs(e.clientX-g.x)+Math.abs(e.clientY-g.y);if(g.touch){if(d>10){clearTimeout(g.tm);DG=null}return}if(d<6)return;dgStart(e.clientX,e.clientY)}
+ dgMove(e.clientX,e.clientY)});
+document.addEventListener('touchmove',function(e){if(DG&&DG.on)e.preventDefault()},{passive:false});
+document.addEventListener('contextmenu',function(e){if(DG)e.preventDefault()});
+document.addEventListener('pointerup',function(e){var g=DG;if(!g)return;clearTimeout(g.tm);DG=null;if(g.on)dgEnd(g,e.clientX,e.clientY)});
+document.addEventListener('pointercancel',function(){var g=DG;if(!g)return;clearTimeout(g.tm);DG=null;if(g.on){dgClean(g);render()}});
+document.addEventListener('click',function(e){if(Date.now()-NOCLICK<400){e.stopPropagation();e.preventDefault()}},true);
+function dgStart(x,y){var g=DG,r=g.el.getBoundingClientRect(),gh=g.el.cloneNode(true);g.on=true;g.dx=x-r.left;g.dy=y-r.top;gh.classList.add('ghost');gh.style.width=r.width+'px';document.body.appendChild(gh);g.gh=gh;g.el.classList.add('dragging');document.body.classList.add('dg');dgMove(x,y)}
+function dropAt(g,x,y){g.gh.style.display='none';var el=document.elementFromPoint(x,y);g.gh.style.display='';var col=el&&el.closest('[data-drop]');return col&&col.dataset.drop==g.kind?col:null}
+function dgMove(x,y){var g=DG;if(!g||!g.gh)return;g.gh.style.left=(x-g.dx)+'px';g.gh.style.top=(y-g.dy)+'px';var col=dropAt(g,x,y);
+ if(g.over!=col){if(g.over)g.over.classList.remove('over');if(col)col.classList.add('over');g.over=col}
+ var b=g.el.closest('.board');if(b){var br=b.getBoundingClientRect();if(x>br.right-40)b.scrollLeft+=14;else if(x<br.left+40)b.scrollLeft-=14}
+ if(y>innerHeight-50)scrollBy(0,14);else if(y<60)scrollBy(0,-14)}
+function dgClean(g){if(g.gh)g.gh.remove();if(g.over)g.over.classList.remove('over');g.el.classList.remove('dragging');document.body.classList.remove('dg');NOCLICK=Date.now()}
+function dgEnd(g,x,y){var col=dropAt(g,x,y);dgClean(g);var c=S.cands[g.id];if(!col||!c){render();return}var v=col.dataset.v;
+ if(g.kind=='stage'){if(stg(c)!=v){c.stage=v;c.stAt=today();if(v=='面試合格'){c.result='合格';if(!c.adopt)c.adopt=AD[0]}else if(v=='面試不合格')c.result='不合格';else if(c.result=='合格'||c.result=='不合格')c.result='';save('cands',g.id,c);toast('已將「'+(c.name||'未命名')+'」移到「'+v+'」')}}
+ else if((c.adopt||'')!=v){c.adopt=v;save('cands',g.id,c);toast('已將「'+(c.name||'未命名')+'」移到「'+v+'」')}
+ render()}
 </script></body></html>

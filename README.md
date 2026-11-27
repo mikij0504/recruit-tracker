@@ -1,4 +1,4 @@
-# 招募面試追蹤（雲端版）
+# 翊禎的HR小幫手｜HR Buddy
 
 網頁放在 GitHub Pages，資料存在 Firebase（Firestore），登入後才能讀寫。公司電腦、家裡電腦用同一個網址、同一組帳號，資料即時同步。
 
